@@ -1,3 +1,18 @@
+/* -------------------------------------------------------------------------------------------------------------------
+.                            COUNTS FREQUENCY IN STRING s OF CHAR's IN QUERY VECTOR USING UNORDERED_MAP
+---------------------------------------------------------------------------------------------------------------------
+input : 
+akash       // input string 
+3           // number of queries
+a b s       // querires to be find
+
+output :
+2           // appearence of a
+0           // appearence of b
+1           // appearence of s
+
+------------------------------------------------------------------------------------------------------------------- */
+
 #include <bits/stdc++.h>
 using namespace std;
 

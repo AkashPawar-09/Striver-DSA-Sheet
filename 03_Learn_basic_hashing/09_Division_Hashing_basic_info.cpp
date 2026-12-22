@@ -1,5 +1,5 @@
 /*
-------------------------------Division hashing ---------------------------
+------------------------------ Division hashing ---------------------------
 
 Division hashing is a hash function technique 
 used to map a key to an index in a hash table 
@@ -44,8 +44,5 @@ Properties :
 Collision handling methods used to :
 Chaining
 Open addressing (linear probing, quadratic probing, double hashing)
-
-
-
 
 */

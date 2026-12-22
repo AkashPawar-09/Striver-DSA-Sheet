@@ -1,22 +1,19 @@
-/*
+/* -------------------------------------------------------------------------------------------------------------------
 
 input : 
-
 7                   // number of inputs in array
 1 2 4 5 4 6 2       // elements in array
 5                   // query elements numbers
 1 2 3 4 5           // actual query elements 
 
-
 output :
-
 1                   // appearence of 1
 2                   // appearence of 2
 0                   // appearence of 3
 2                   // appearence of 4
 1                   // appearence of 5
 
-*/
+------------------------------------------------------------------------------------------------------------------- */
 
 
 #include <bits/stdc++.h>
@@ -27,7 +24,6 @@ public:
     vector<int> frequencyQuery(vector<int>& arr, vector<int>& queries) {
         unordered_map<int, int> freq;
 
-        // precompute
         for(int x : arr) {
             freq[x]++;
         }
@@ -35,7 +31,7 @@ public:
         // answer queries
         vector<int> result;
         for(int q : queries) {
-            result.push_back(freq[q]); // returns 0 if not present
+            result.push_back(freq[q]);          // returns 0 if not present
         }
 
         return result;
